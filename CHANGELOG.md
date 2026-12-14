@@ -1,5 +1,11 @@
 # @plttn/mkd
 
+## 0.2.4
+
+### Patch Changes
+
+- 44704ed: Update the transitive js-yaml 3.x and 4.x dependencies to patched versions without changing major versions.
+
 ## 0.2.3
 
 ### Patch Changes
