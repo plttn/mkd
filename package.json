@@ -25,19 +25,19 @@
   "keywords": [],
   "author": "",
   "license": "MIT",
-  "packageManager": "pnpm@11.20.0",
+  "packageManager": "pnpm@11.29.1",
   "devDependencies": {
-    "@biomejs/biome": "2.5.7",
+    "@biomejs/biome": "2.6.10",
     "@changesets/cli": "2.31.1",
-    "@types/node": "25.9.5",
+    "@types/node": "25.9.13",
     "prettier": "3.9.6",
     "tsdown": "0.22.14",
     "tsx": "4.23.15",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "@clack/prompts": "^1.4.0",
-    "@sindresorhus/slugify": "^3.0.0",
+    "@sindresorhus/slugify": "^3.0.1",
     "cmd-ts": "^0.15.0",
     "filenamify": "^7.0.1",
     "@11ty/gray-matter": "^2.0.2",
