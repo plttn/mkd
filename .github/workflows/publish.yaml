@@ -26,6 +26,6 @@ jobs:
       - run: pnpm ci
       - name: Create Release Pull Request or Publish
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           publish: pnpm run ci:publish
